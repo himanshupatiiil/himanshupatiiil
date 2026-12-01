@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Frontend window">
+  <style>.b{animation:b 2.4s ease-in-out infinite}.b2{animation-delay:.8s}.b3{animation-delay:1.6s}@keyframes b{0%,100%{opacity:.45}50%{opacity:1}}@media (prefers-reduced-motion:reduce){.b{animation:none}}</style>
+  <rect x="6" y="10" width="52" height="44" rx="7" fill="#24104f" stroke="#e040c0" stroke-width="2.5"/>
+  <path d="M6 20h52" stroke="#e040c0" stroke-width="2.5"/>
+  <circle cx="13" cy="15" r="1.8" fill="#ff5f57"/><circle cx="19" cy="15" r="1.8" fill="#febc2e"/><circle cx="25" cy="15" r="1.8" fill="#28c840"/>
+  <rect class="b" x="12" y="26" width="16" height="22" rx="3" fill="#4cc9f0"/>
+  <rect class="b b2" x="32" y="26" width="20" height="9" rx="3" fill="#8a63e8"/>
+  <rect class="b b3" x="32" y="39" width="20" height="9" rx="3" fill="#e040c0"/>
+</svg>

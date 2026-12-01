@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+  <title id="t">Himanshu Patil, Senior Developer, Pune</title>
+  <desc id="d">A circuit board: C#, .NET, Azure, SQL Server, Angular, React, DevOps, AI and clean code wired into a chip marked HP, with signals pulsing along the traces.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#faf7ff"/><stop offset="1" stop-color="#ebe2ff"/></linearGradient>
+    <pattern id="dt" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#6d4bd8" fill-opacity=".16"/></pattern>
+    <style>
+      .pl { stroke-dasharray: 7 93; animation: pl 2.6s linear infinite; }
+      .d2 { animation-delay: .5s; } .d3 { animation-delay: 1s; } .d4 { animation-delay: 1.5s; } .d5 { animation-delay: 2s; }
+      @keyframes pl { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+      .halo { animation: halo 2.6s ease-in-out infinite; }
+      @keyframes halo { 0%, 100% { stroke-opacity: .1; } 50% { stroke-opacity: .45; } }
+      @media (prefers-reduced-motion: reduce) { .pl, .halo { animation: none; } }
+    </style>
+  </defs>
+
+  <rect x=".5" y=".5" width="1279" height="319" rx="22" fill="url(#bg)" stroke="#d9ccff"/>
+  <rect x="680" y="1" width="598" height="318" fill="url(#dt)"/>
+
+  <g fill="none" stroke="#b9a6f0" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M830 70H900V120H995"/><path d="M830 115H915V140H995"/><path d="M830 160H995"/><path d="M830 205H915V180H995"/><path d="M830 250H900V200H995"/>
+    <path d="M1125 160H1200"/><path d="M1060 95V44"/><path d="M1060 225V276"/>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <path class="pl" pathLength="100" stroke="#d6249f" d="M830 70H900V120H995"/>
+    <path class="pl d2" pathLength="100" stroke="#0e8ad1" d="M830 115H915V140H995"/>
+    <path class="pl d3" pathLength="100" stroke="#d6249f" d="M830 160H995"/>
+    <path class="pl d4" pathLength="100" stroke="#0e8ad1" d="M830 205H915V180H995"/>
+    <path class="pl d5" pathLength="100" stroke="#d6249f" d="M830 250H900V200H995"/>
+    <path class="pl d3" pathLength="100" stroke="#0e8ad1" d="M1125 160H1200"/>
+    <path class="pl d2" pathLength="100" stroke="#d6249f" d="M1060 95V44"/>
+    <path class="pl d4" pathLength="100" stroke="#0e8ad1" d="M1060 225V276"/>
+  </g>
+  <g fill="#ffffff" stroke="#6d4bd8" stroke-width="2">
+    <circle cx="830" cy="70" r="6"/><circle cx="830" cy="115" r="6"/><circle cx="830" cy="160" r="6"/><circle cx="830" cy="205" r="6"/><circle cx="830" cy="250" r="6"/>
+    <circle cx="1200" cy="160" r="6"/><circle cx="1060" cy="44" r="6"/><circle cx="1060" cy="276" r="6"/>
+  </g>
+  <g font-family="Consolas,Menlo,monospace" font-size="13" fill="#2b1a5c">
+    <text x="816" y="74" text-anchor="end">C# · .NET</text><text x="816" y="119" text-anchor="end">Azure</text><text x="816" y="164" text-anchor="end">SQL Server</text><text x="816" y="209" text-anchor="end">Angular</text><text x="816" y="254" text-anchor="end">React</text>
+    <text x="1200" y="140" text-anchor="middle">AI</text><text x="1074" y="48">DevOps</text><text x="1074" y="280">Clean code</text>
+  </g>
+  <rect x="995" y="95" width="130" height="130" rx="14" fill="#ffffff" stroke="#d6249f" stroke-width="2.5"/>
+  <rect x="1007" y="107" width="106" height="106" rx="8" fill="none" stroke="#6d4bd8" stroke-opacity=".3"/>
+  <text x="1060" y="172" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="800" font-size="44" fill="#1a0b3d">HP</text>
+  <text x="1060" y="198" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="11" fill="#5b4a8a">SR DEV · 2026</text>
+  <rect class="halo" x="995" y="95" width="130" height="130" rx="14" fill="none" stroke="#d6249f" stroke-width="6" stroke-opacity=".25"/>
+
+  <text x="64" y="80" font-family="Consolas,Menlo,monospace" font-size="14" fill="#c2187f">REV 2026 · SENIOR DEVELOPER · PUNE, INDIA</text>
+  <text x="64" y="146" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="58" fill="#1a0b3d">Himanshu Patil</text>
+  <line x1="64" y1="166" x2="452" y2="166" stroke="#0e8ad1" stroke-width="3"/>
+  <text x="64" y="208" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#4b3a7a">Wiring .NET, cloud data and frontends into</text>
+  <text x="64" y="238" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#4b3a7a">one clean system, with AI on the board.</text>
+</svg>

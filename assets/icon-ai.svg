@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="AI spark">
+  <style>.s{transform-origin:32px 32px;animation:s 3s ease-in-out infinite}@keyframes s{0%,100%{transform:scale(.82) rotate(0deg)}50%{transform:scale(1) rotate(45deg)}}.t{animation:t 3s ease-in-out infinite}@keyframes t{0%,100%{opacity:.3}50%{opacity:1}}@media (prefers-reduced-motion:reduce){.s,.t{animation:none}}</style>
+  <circle cx="32" cy="32" r="26" fill="#24104f" stroke="#8a63e8" stroke-width="2.5"/>
+  <path class="s" d="M32 12c2 12 8 18 20 20-12 2-18 8-20 20-2-12-8-18-20-20 12-2 18-8 20-20z" fill="#e040c0"/>
+  <circle class="t" cx="47" cy="17" r="3" fill="#4cc9f0"/>
+  <circle class="t" cx="18" cy="48" r="2.4" fill="#4cc9f0" style="animation-delay:1.5s"/>
+</svg>

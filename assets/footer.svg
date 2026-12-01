@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="110" viewBox="0 0 1280 110" role="img" aria-label="Circuit traces meeting at a chip marked HP">
+  <style>.p{stroke-dasharray:5 95;animation:p 3s linear infinite}.d2{animation-delay:1s}.d3{animation-delay:2s}@keyframes p{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+  <g fill="none" stroke="#8a63e8" stroke-opacity=".55" stroke-width="2" stroke-linejoin="round">
+    <path d="M40 30H420L460 55H600"/><path d="M40 80H420L460 55"/><path d="M1240 30H860L820 55H680"/><path d="M1240 80H860L820 55"/>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <path class="p" pathLength="100" stroke="#e040c0" d="M40 30H420L460 55H600"/>
+    <path class="p d2" pathLength="100" stroke="#4cc9f0" d="M40 80H420L460 55H600"/>
+    <path class="p d3" pathLength="100" stroke="#e040c0" d="M1240 80H860L820 55H680"/>
+    <path class="p d2" pathLength="100" stroke="#4cc9f0" d="M1240 30H860L820 55H680"/>
+  </g>
+  <rect x="600" y="20" width="80" height="70" rx="10" fill="#24104f" stroke="#e040c0" stroke-width="2.5"/>
+  <text x="640" y="63" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="800" font-size="24" fill="#ffffff">HP</text>
+</svg>

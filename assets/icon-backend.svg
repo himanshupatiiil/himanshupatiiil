@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Backend chip">
+  <style>.p{stroke-dasharray:4 28;animation:p 1.8s linear infinite}@keyframes p{to{stroke-dashoffset:-32}}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+  <g stroke="#8a63e8" stroke-width="2.5" stroke-linecap="round"><path d="M22 6v8M32 6v8M42 6v8M22 50v8M32 50v8M42 50v8M6 22h8M6 32h8M6 42h8M50 22h8M50 32h8M50 42h8"/></g>
+  <g stroke="#e040c0" stroke-width="2.5" stroke-linecap="round" fill="none"><path class="p" d="M6 32h8M50 32h8"/></g>
+  <rect x="14" y="14" width="36" height="36" rx="7" fill="#24104f" stroke="#e040c0" stroke-width="2.5"/>
+  <path d="M27 25l-6 7 6 7M37 25l6 7-6 7" fill="none" stroke="#4cc9f0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="24" viewBox="0 0 1280 24" role="img" aria-label="Divider">
+  <style>.p{stroke-dasharray:6 94;animation:p 4s linear infinite}@keyframes p{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+  <path d="M40 12H560L572 4H708L720 12H1240" fill="none" stroke="#8a63e8" stroke-opacity=".55" stroke-width="2"/>
+  <path class="p" pathLength="100" d="M40 12H560L572 4H708L720 12H1240" fill="none" stroke="#e040c0" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#24104f" stroke="#8a63e8" stroke-width="2"><circle cx="40" cy="12" r="4"/><circle cx="640" cy="4" r="3.5"/><circle cx="1240" cy="12" r="4"/></g>
+</svg>

@@ -1,0 +1,53 @@
+name: Refresh profile images
+
+# Redraws the activity card and the contribution snake once a day, and commits them only when they changed.
+# Uses only the workflow's own token: it reads public profile data, and nothing in any private repository.
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/render-activity.mjs"
+      - ".github/workflows/profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Activity card
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          gh api graphql -f login="$LOGIN" -f query='query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}' > "$RUNNER_TEMP/calendar.json"
+          node scripts/render-activity.mjs "$RUNNER_TEMP/calendar.json" assets/generated
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/generated/snake-dark.svg?palette=github-dark&color_snake=#4cc9f0&color_dots=#2a1558,#5b2a9e,#8e3fd0,#c94be0,#ff4fd8
+            assets/generated/snake-light.svg?palette=github-light&color_snake=#0e8ad1&color_dots=#e6dcff,#cbb5f5,#a77ce8,#d65bd0,#d6249f
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "chore: refresh profile images"
+          git push
